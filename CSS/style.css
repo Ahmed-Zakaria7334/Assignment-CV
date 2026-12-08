@@ -1,0 +1,151 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #F4F7FB;
+}
+/* start Repeated-Codes */
+.container{
+border-radius: 15px;
+width: 70%;
+margin: 30px auto;
+padding: 20px;
+}
+.float-style{
+    float: left;
+}
+.links-view{
+border: 1px solid #406892;
+background-color: #2A5685;
+display: inline-block;
+padding: 15px;
+Text-decoration: none;
+margin: 10px 5px;
+}
+.Text-Header{
+    color: #0B3D73;
+}
+.hr-style{
+    border: none;
+  height: 2px;
+  background-color: #E0F0FF;
+}
+.bg-box{
+    background-color: #18487B;
+}
+/* end Repeated-Codes */
+
+/* start section-Header*/
+.section .section-Header,.section .footer-copyright p{
+    text-align: center;
+}
+.section .section-Header h1,.section .section-Header a,.section .section-About-me a,.section .Contact-Me h2,.section .Contact-Me p,.section .Contact-Me a,.section .footer-copyright p{
+    color: #FFFFFF;
+}
+.section .section-Header p{
+    color: #A0DCFF;
+}
+.section .section-Header a,.section .Contact-Me a{
+border-radius: 40px;
+}
+/* end section-Header*/
+
+
+/* start section-About-me */
+.section .section-About-me,.section .My-Skills,.section .Experience{
+    background-color: #FFFFFF;
+}
+.section .section-About-me img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #E8F4FF;
+    margin: 15px 10px;
+}
+.section .section-About-me .text p b,.section .Experience .card-ex h4{
+    color: #0B65AD;
+}
+.section .section-About-me .text p{
+margin-top: 15px;
+margin-top: 20px;
+}
+.section .section-About-me .text{
+        margin: 50px 240px;
+        width: 100%;
+}
+.section .section-About-me a{
+    background-color: #0B65AD;
+    border-radius: 10px;
+    margin-left: auto;   
+}
+.clear-fix{
+    clear: both;
+    margin: 0;
+}
+/* end section-About-me */
+
+
+/* start My-Skills */
+.section .My-Skills .header-list{
+    color: #0B65AD;
+}
+.section .My-Skills .list-skills .card{
+    width: 25%;
+    padding: 10 10px;
+}
+.section .My-Skills .list-skills span{
+    padding-top: 5px;
+    display: inline-block;
+}
+.section .My-Skills .list-skills .card .inner{
+    background-color: #FAFCFF;
+    border-radius: 15px;
+    padding: 15px;
+}
+.section .My-Skills .list-skills{
+    width: 100%;
+    margin: auto;
+}
+/* end My-Skills */
+
+/* start Experience */
+.section .Experience .card-ex{
+    background-color: #F8FAFC;
+    border-radius: 10px;
+    padding: 15px;
+    border-left: 5px solid #0B65AD;
+    margin: 20px 10px;
+
+}
+.section .Experience .card-ex img{
+    width: 100px;
+    height: 100px;
+    background-color: #FFFFFF;
+    padding: 10px;
+    border: 3px solid #E8F4FF;
+    border-radius: 15px;
+}
+.section .Experience .card-ex .inner{
+    margin-left: 120px;
+}
+/* end Experience */
+
+/* start Contact-Me */
+.section .Contact-Me hr{
+border: none;
+  height: 1px;
+  background-color: #466D95;
+}
+.section .Contact-Me a{
+border-radius: 15px;
+}
+/* end Contact-Me */
+
+/* start footer-copyright */
+.section .footer-copyright{
+    background-color: #071A35;
+}
+.section .footer-copyright p span{
+    color: #7BC8FF;
+}
+/* end footer-copyright */
